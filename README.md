@@ -38,6 +38,8 @@
 * Flash via `PlatformIO`
 
 ## 3D Prints
+* **Mesh Detect Cases by out0fstep https://x.com/DorkfeastTeam
+https://makerworld.com/en/models/1795881-mesh-detect-case#profileId-1914570
   
 * **Mesh Detect SMA mount clip**
   SMA mount clip for the Mesh Destect board by OrdoOuroboros
