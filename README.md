@@ -45,7 +45,7 @@ https://makerworld.com/en/models/1795881-mesh-detect-case#profileId-1914570
   SMA mount clip for the Mesh Destect board by OrdoOuroboros
   https://www.printables.com/model/1294183-mesh-detect-board-sma-mount
 
-* **Mesh Detect Keychain**
+* **Mesh Detect Keychain by out0fstep **
   https://makerworld.com/en/models/1798841-mesh-detect-keychain#profileId-1918062
 
 ## Project Helpers
