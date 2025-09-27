@@ -7,7 +7,7 @@
 
 ## Firmware Options
 
-### 🎥 1. OUI Sniffer
+### 1. OUI Sniffer
 
 * **[Official OUI FW](https://github.com/colonelpanichacks/esp32-oui-sniffer/tree/Xiao-esp32-c3-serial)**
 
@@ -18,16 +18,16 @@
 * Flash via **Arduino IDE**.
 
 
-### 2. 🌲 Deepwoods Device Detection
+### 2. Deepwoods Device Detection
 
 * [Deepwoods Device Detection](https://github.com/colonelpanichacks/deepwoods_device_detection)
 * Scan WiFi and BT to form a baseline and alert to new devices.
 * Detects and alerts on **new** devices.
 * Flash via `PlatformIO`
 
-### 3. 🛸 Drone Remote ID to Meshtastic - BT and WiFi
+### 3. Drone Remote ID to Meshtastic - BT and WiFi
 
-*With Mesh-Mapper API 📡*
+*With Mesh-Mapper API*
 
 * [WiFi/BT Drone Remote id to Meshtastic](https://github.com/colonelpanichacks/WiFi-RemoteID)
 
@@ -44,6 +44,9 @@ https://makerworld.com/en/models/1795881-mesh-detect-case#profileId-1914570
 * **Mesh Detect SMA mount clip**
   SMA mount clip for the Mesh Destect board by OrdoOuroboros
   https://www.printables.com/model/1294183-mesh-detect-board-sma-mount
+
+* **Mesh Detect Keychain**
+  https://makerworld.com/en/models/1798841-mesh-detect-keychain#profileId-1918062
 
 ## Project Helpers
 
