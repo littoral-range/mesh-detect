@@ -1,7 +1,12 @@
-<h1 align="center">Mesh Detect</h1>
+# ███╗   ███╗███████╗███████╗██╗  ██╗    ██████╗ ███████╗████████╗███████╗ ██████╗████████╗
+# ████╗ ████║██╔════╝██╔════╝██║  ██║    ██╔══██╗██╔════╝╚══██╔══╝██╔════╝██╔════╝╚══██╔══╝
+# ██╔████╔██║█████╗  ███████╗███████║    ██║  ██║█████╗     ██║   █████╗  ██║        ██║   
+# ██║╚██╔╝██║██╔══╝  ╚════██║██╔══██║    ██║  ██║██╔══╝     ██║   ██╔══╝  ██║        ██║   
+# ██║ ╚═╝ ██║███████╗███████║██║  ██║    ██████╔╝███████╗   ██║   ███████╗╚██████╗   ██║   
+# ╚═╝     ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝    ╚═════╝ ╚══════╝   ╚═╝   ╚══════╝ ╚═════╝   ╚═╝   
 
 <p align="center">
-  <img src="mesh.png" alt="eye" width="70%" />
+  <img src="mesh.png" alt="Mesh Detect" width="70%" />
 </p>
 
 
@@ -45,7 +50,7 @@ https://makerworld.com/en/models/1795881-mesh-detect-case#profileId-1914570
   SMA mount clip for the Mesh Destect board by OrdoOuroboros
   https://www.printables.com/model/1294183-mesh-detect-board-sma-mount
 
-* **Mesh Detect Keychain by out0fstep **
+* **Mesh Detect Keychain**
   https://makerworld.com/en/models/1798841-mesh-detect-keychain#profileId-1918062
 
 ## Project Helpers
